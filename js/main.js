@@ -15,7 +15,6 @@
   var FORMSPREE_ENDPOINT = '';
 
   var MAIL_TO = 'jhlee@co-well.co.kr';
-  var PHONE = '+821096471541';
   var STORAGE_KEY = 'cowell-lang';
 
   /* ------------------------------------------------------------------------
